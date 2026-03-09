@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Performance Predictor</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg,#74ebd5,#ACB6E5);
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .box{
+            background:white;
+            padding:30px;
+            border-radius:12px;
+            width:350px;
+            text-align:center;
+            box-shadow:0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        input,select{
+            width:90%;
+            padding:10px;
+            margin:10px 0;
+            border-radius:8px;
+            border:1px solid #ccc;
+        }
+
+        button{
+            background:#2e86de;
+            color:white;
+            padding:12px;
+            width:95%;
+            border:none;
+            border-radius:8px;
+            font-size:16px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#1b4f72;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h2>Student Performance Prediction</h2>
+
+    <form action="/predict" method="POST">
+
+        <select name="subject" required>
+            <option value="">Select Subject</option>
+            <option value="math">Maths</option>
+            <option value="reading">English</option>
+            <option value="writing">Science</option>
+        </select>
+
+        <input type="number" name="reading" placeholder="Reading Score" required>
+        <input type="number" name="writing" placeholder="Writing Score" required>
+
+        <button type="submit">Predict Score</button>
+    </form>
+</div>
+
+</body>
+</html>

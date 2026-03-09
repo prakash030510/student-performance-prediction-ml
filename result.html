@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background: linear-gradient(135deg,#74ebd5,#ACB6E5);
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .card{
+            background:white;
+            padding:30px;
+            border-radius:12px;
+            width:400px;
+            text-align:center;
+            box-shadow:0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .score{
+            font-size:28px;
+            color:green;
+            margin:15px 0;
+        }
+
+        .recommend{
+            margin-top:15px;
+            font-size:16px;
+        }
+
+        .hours{
+            margin-top:10px;
+            font-weight:bold;
+        }
+
+        a{
+            display:inline-block;
+            margin-top:20px;
+            padding:10px 20px;
+            background:#2e86de;
+            color:white;
+            text-decoration:none;
+            border-radius:8px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>Predicted {{subject}} Score</h2>
+
+    <div class="score">
+        {{prediction}}
+    </div>
+
+    <div class="recommend">
+        {{message}}
+    </div>
+
+    <div class="hours">
+        Recommended Study Hours: {{hours}} hrs/day
+    </div>
+
+    <a href="/">Predict Again</a>
+</div>
+</body>
+</html>
